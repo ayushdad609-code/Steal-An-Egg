@@ -1,0 +1,8 @@
+/ServerPackages/
+/Packages/
+/work/
+*.rbxlx
+*.rbxl
+/.env
+/.env.*
+!/.env.example

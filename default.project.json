@@ -1,0 +1,16 @@
+{
+  "name": "Steal An Egg",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "GameShared": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "Game": { "$path": "src/server" },
+      "Packages": { "$path": "ServerPackages" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": { "Game": { "$path": "src/client" } }
+    }
+  }
+}
